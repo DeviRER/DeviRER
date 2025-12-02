@@ -1,10 +1,12 @@
 > "В цифровом мире нет запертых дверей — есть только код, который нужно понять."![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Web+Penetration+Testing;PHP+Developer;Web+Security+Research;Linux+Enthusiast)
 
-![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif)
+> ![Command Line](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=2000&color=00FF00&center=true&vCenter=true&width=600&lines=nmap+-sV+web-pentest.github.io;git+commit+-m+%22Another+vuln+hunted%22;php+-S+localhost:8080;echo+%22Mission+accomplished%22)
+
 
 # 💫 About Me:
 🔭 Считаю что в этом мире всё возможно, зависит от подхода.<br>🤝 Готов послушать ваше предложения о новых проектах.<br>🌱 Своими проектами облегчаю жизнь (хотя не все мои проекты готовы оказать помощь).<br>💬 Самое главное - практика.<br>⚡ Мотивация к вершинам, это наше всё.
 
+![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif)
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/hack___________the___________box) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_penetrating_) 
