@@ -1,4 +1,5 @@
-> "В цифровом мире нет запертых дверей — есть только код, который нужно понять."![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Web+Penetration+Testing;PHP+Developer;Web+Security+Research;Linux+Enthusiast)
+#### В цифровом мире нет запертых дверей — есть только код, который нужно понять. 
+> ![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Web+Penetration+Testing;PHP+Developer;Web+Security+Research;Linux+Enthusiast)
 
 > ![Command Line](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=2000&color=00FF00&center=true&vCenter=true&width=600&lines=nmap+-sV+web-pentest.github.io;git+commit+-m+%22Another+vuln+hunted%22;php+-S+localhost:8080;echo+%22Mission+accomplished%22)
 
