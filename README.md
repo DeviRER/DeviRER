@@ -22,6 +22,8 @@
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=web-pentest&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=web-pentest&show_icons=true&theme=radical)
+
+![web-pentest's GitHub stats](https://github-readme-stats.vercel.app/api?username=web-pentest&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=web-pentest&theme=radical)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
