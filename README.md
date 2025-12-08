@@ -16,14 +16,12 @@
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/hack___________the___________box) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_penetrating_) 
+![GitHub Stars](https://img.shields.io/github/stars/web-pentest?style=social)
 
 # 💻 Tech Stack:
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=white)
 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=web-pentest&limit=5&theme=tokyonight&combine_all_yearly_contributions=true)
-
-![web-pentest's GitHub stats](https://github-readme-stats.vercel.app/api?username=web-pentest&show=reviews,discussions_started,discussions_answered,prs_merged,prs_merged_percentage)
-![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=web-pentest&theme=radical)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
