@@ -9,6 +9,12 @@
 
 ![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif)
 
+## 🔥 Featured Projects:
+
+### 🎮 **CodeStalker** - CLI Hacking Game
+[![CodeStalker](https://img.shields.io/badge/CodeStalker-CLI%20Hacking%20Game-brightgreen?style=for-the-badge&logo=php&logoColor=white)](https://github.com/web-pentest/CodeStalker)
+> **Этическая хакерская игра в терминале!** Симуляция реальных инструментов (`nmap`, `hydra`, `sqlmap`) для обучения кибербезопасности. 5+ миссий, система рангов, прогресс-бары. PHP | 2025
+
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/hack___________the___________box) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_penetrating_) 
 
