@@ -8,7 +8,7 @@
 
 ![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif)
 
-### 🔥 Featured Projects:
+## 🔥 Featured Projects:
 
 ### 🎮 **CodeStalker** - CLI Hacking Game
 [![CodeStalker](https://img.shields.io/badge/CodeStalker-CLI%20Hacking%20Game-brightgreen?style=for-the-badge&logo=php&logoColor=white)](https://github.com/web-pentest/CodeStalker)
