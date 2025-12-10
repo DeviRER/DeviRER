@@ -19,18 +19,33 @@
 > - 🐧 Дома чувствую себя в терминале под Linux, особенно зимой, когда за окном темно и тихо.  
 > - ⚙️ Люблю небольшие скрипты и утилиты, которые экономят пару минут, но по ощущениям — целый час.  
 
----
+<img 
+  src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
+  alt="Coding Vibes"
+  width="3000"
+  height="25"
+  align="left">
 
 ## 🌨️ Контакты
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord-tracker.com/snowing/)
 [![Instagram](https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=00E0FF)](https://instagram.com/_penetrating_)
 
----
+<img 
+  src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
+  alt="Coding Vibes"
+  width="3000"
+  height="25"
+  align="left">
 
 # 💻 Tech Stack: ![GitHub Stars](https://img.shields.io/github/stars/web-pentest?style=social)
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=FFFFFF) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=FFFFFF) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=FFFFFF) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=FFFFFF) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=FFFFFF)
 
----
+<img 
+  src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
+  alt="Coding Vibes"
+  width="3000"
+  height="25"
+  align="left">
 
 ### 🔝 Top Contributed Repo
 ![Top Repos](https://github-contributor-stats.vercel.app/api?username=web-pentest&limit=5&theme=nord&combine_all_yearly_contributions=true&cache_buster=2025-12-08)
