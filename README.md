@@ -33,8 +33,7 @@
 ---
 
 ### 🔝 Top Contributed Repo
-
-![](https://github-contributor-stats.vercel.app/api?username=web-pentest&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&cache_buster=2025-12-08)
+![Top Repos](https://github-contributor-stats.vercel.app/api?username=web-pentest&limit=5&theme=nord&combine_all_yearly_contributions=true&cache_buster=2025-12-08)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
