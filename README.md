@@ -6,7 +6,7 @@
 > ![Command Line](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=2000&color=00FF00&center=true&vCenter=true&width=700&lines=nmap+-sV+web-pentest.github.io;git+commit+-m+%22Another+vuln+hunted%22;php+-S+localhost:8080;echo+%22Mission+accomplished%22)
 
 <p align="center">
-  <img src="https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif" 
+  <img src="https://i.pinimg.com/1200x/48/fd/9a/48fd9a56792b4186f9dcb61015c27ae1.jpg" 
        alt="Coding Vibes" width="850">
 </p>
 
