@@ -8,7 +8,7 @@
 
 <p align="center">
   <img src="https://i.pinimg.com/1200x/48/fd/9a/48fd9a56792b4186f9dcb61015c27ae1.jpg" 
-       alt="Coding Vibes" width="850">
+       alt="Coding Vibes" width="750">
 </p>
 
 ---
