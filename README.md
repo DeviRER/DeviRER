@@ -1,7 +1,7 @@
 <!-- ![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif) -->
 <p align="center">
   <img src="https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif" 
-       alt="Coding Vibes" width="800">
+       alt="Coding Vibes" width="850">
 </p>
 
 ### В цифровом мире нет запертых дверей — есть только код, который нужно понять. 
