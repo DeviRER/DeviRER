@@ -21,8 +21,9 @@
 
 ---
 
-## 🌐 Socials:
-[![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/hack___________the___________box) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/_penetrating_) 
+## 🌨️ Контакты
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/hack___________the___________box)
+[![Instagram](https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=00E0FF)](https://instagram.com/_penetrating_)
 ![GitHub Stars](https://img.shields.io/github/stars/web-pentest?style=social)
 
 ---
