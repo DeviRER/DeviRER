@@ -1,3 +1,9 @@
+<!-- ![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif) -->
+<p align="center">
+  <img src="https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif" 
+       alt="Coding Vibes" width="700">
+</p>
+
 ### В цифровом мире нет запертых дверей — есть только код, который нужно понять. 
 > ![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Web+Penetration+Testing;PHP+Developer;Web+Security+Research;Linux+Enthusiast)
 
@@ -5,8 +11,6 @@
 
 # 💫 About Me:
 🔭 Считаю что в этом мире всё возможно, зависит от подхода.<br>🤝 Готов послушать ваше предложения о новых проектах.<br>🌱 Своими проектами облегчаю жизнь (хотя не все мои проекты готовы оказать помощь).<br>💬 Самое главное - практика.<br>⚡ Мотивация к вершинам, это наше всё.
-
-![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif)
 
 ## 🔥 Featured Projects:
 
