@@ -23,7 +23,7 @@
   src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
   alt="Coding Vibes"
   width="3000"
-  height="25"
+  height="10"
   align="left">
 
 ## 🌨️ Контакты
@@ -34,7 +34,7 @@
   src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
   alt="Coding Vibes"
   width="3000"
-  height="25"
+  height="10"
   align="left">
 
 # 💻 Tech Stack: ![GitHub Stars](https://img.shields.io/github/stars/web-pentest?style=social)
@@ -44,7 +44,7 @@
   src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
   alt="Coding Vibes"
   width="3000"
-  height="25"
+  height="10"
   align="left">
 
 ### 🔝 Top Contributed Repo
