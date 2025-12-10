@@ -1,9 +1,10 @@
 <!-- ![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif) -->
 
 <!-- ### В цифровом мире нет запертых дверей — есть только код, который нужно понять. -->
-> ![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Web+Penetration+Testing;PHP+Developer;Web+Security+Research;Linux+Enthusiast)
 
-> ![Command Line](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=2000&color=00FF00&center=true&vCenter=true&width=700&lines=nmap+-sV+web-pentest.github.io;git+commit+-m+%22Another+vuln+hunted%22;php+-S+localhost:8080;echo+%22Mission+accomplished%22)
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00E0FF&center=true&vCenter=true&width=650&lines=In+the+snowy+terminal+night;PHP+%7C+Web+Security+%7C+Linux;One+more+request...+one+more+exploit" alt="Typing intro">
+</p>
 
 <p align="center">
   <img src="https://i.pinimg.com/1200x/48/fd/9a/48fd9a56792b4186f9dcb61015c27ae1.jpg" 
