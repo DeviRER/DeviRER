@@ -1,9 +1,9 @@
 <!-- ![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif) -->
 
 <!-- ### В цифровом мире нет запертых дверей — есть только код, который нужно понять. -->
-> ![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=600&lines=Web+Penetration+Testing;PHP+Developer;Web+Security+Research;Linux+Enthusiast)
+> ![Typing Animation](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=700&lines=Web+Penetration+Testing;PHP+Developer;Web+Security+Research;Linux+Enthusiast)
 
-> ![Command Line](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=2000&color=00FF00&center=true&vCenter=true&width=600&lines=nmap+-sV+web-pentest.github.io;git+commit+-m+%22Another+vuln+hunted%22;php+-S+localhost:8080;echo+%22Mission+accomplished%22)
+> ![Command Line](https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=20&pause=2000&color=00FF00&center=true&vCenter=true&width=700&lines=nmap+-sV+web-pentest.github.io;git+commit+-m+%22Another+vuln+hunted%22;php+-S+localhost:8080;echo+%22Mission+accomplished%22)
 
 <p align="center">
   <img src="https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif" 
@@ -30,6 +30,7 @@
 
 ![](https://github-contributor-stats.vercel.app/api?username=web-pentest&limit=5&theme=tokyonight&combine_all_yearly_contributions=true&cache_buster=2025-12-08)
 
-## 📊 GitHub Stats![web-pentest's GitHub stats](https://github-readme-stats.vercel.app/api?username=web-pentest&show_icons=true&theme=tokyonight)
+## 📊 GitHub Stats
+![web-pentest's GitHub stats](https://github-readme-stats.vercel.app/api?username=web-pentest&show_icons=true&theme=tokyonight)
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
