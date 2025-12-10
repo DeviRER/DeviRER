@@ -19,7 +19,7 @@
 - ⚙️ Люблю небольшие скрипты и утилиты, которые экономят пару минут, но по ощущениям — целый час.  
 
 <img 
-  src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
+  src="https://i.pinimg.com/originals/e3/33/24/e33324f1f3aa3d172aac8e5ac4cdd540.gif"
   alt="Coding Vibes"
   width="3000"
   height="10"
@@ -30,7 +30,7 @@
 [![Instagram](https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=00E0FF)](https://instagram.com/_penetrating_)
 
 <img 
-  src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
+  src="https://i.pinimg.com/originals/e3/33/24/e33324f1f3aa3d172aac8e5ac4cdd540.gif"
   alt="Coding Vibes"
   width="3000"
   height="10"
@@ -40,7 +40,7 @@
 ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=FFFFFF) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=FFFFFF) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=FFFFFF) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=FFFFFF) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=FFFFFF)
 
 <img 
-  src="https://i.pinimg.com/originals/9c/e2/c2/9ce2c2938c9c65beabfca7738716c081.gif"
+  src="https://i.pinimg.com/originals/e3/33/24/e33324f1f3aa3d172aac8e5ac4cdd540.gif"
   alt="Coding Vibes"
   width="3000"
   height="10"
