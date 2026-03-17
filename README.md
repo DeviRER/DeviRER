@@ -48,7 +48,5 @@
   align="left">
 > - 
 ### 🔝 Top Contributed Repo: ![GitHub Stars](https://img.shields.io/github/stars/web-pentest?style=social)
-![Top Repos](https://github-contributor-stats.vercel.app/api?username=web-pentest&limit=5&theme=nord&combine_all_yearly_contributions=true&cache_buster=2025-12-08)
-
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
