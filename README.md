@@ -12,7 +12,19 @@
 </p>
 
 ---
+### 🌐 Мои проекты (Live Sites)
+*Здесь будут ссылки на твои работающие инструменты:*
 
+- 🖼️ **[Privacy Converter](https://web-pentest.github.io/privacy-converter/)** — Оффлайн конвертер изображений (HEIC/JPG/PNG). Без серверов и рекламы.
+- 🚀 *Новые проекты скоро появятся...*
+
+<img 
+  src="https://i.pinimg.com/originals/e3/33/24/e33324f1f3aa3d172aac8e5ac4cdd540.gif"
+  alt="Coding Vibes"
+  width="3000"
+  height="10"
+  align="left">
+> - 
 ## ❄️ О себе
 - 🔐 none<!--Копаюсь в веб‑уязвимостях, конфигурациях и пайплайнах — интересует всё, что можно сломать и починить.  -->
 - 🐧 none<!--Дома чувствую себя в терминале под Linux, особенно зимой, когда за окном темно и тихо.  -->
@@ -27,6 +39,7 @@
   align="left">
 > - 
 ## 🌨️ Контакты
+[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/archtesting)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord-tracker.com/snowing/)
 [![Instagram](https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=00E0FF)](https://instagram.com/_penetrating_)
 
@@ -47,6 +60,4 @@
   height="10"
   align="left">
 > - 
-### 🔝 Top Contributed Repo: ![GitHub Stars](https://img.shields.io/github/stars/web-pentest?style=social)
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
-
