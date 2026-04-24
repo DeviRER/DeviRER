@@ -13,7 +13,7 @@
 
 ---
 ### 🌐 Мои проекты (Live Sites)
-*Здесь будут ссылки на мои работающие инструменты:*
+<!-- *Здесь будут ссылки на мои работающие инструменты:* -->
 
 - 🖼️ **[Privacy Converter](https://web-pentest.github.io/privacy-converter/)** — Оффлайн конвертер изображений (HEIC/JPG/PNG). Без серверов и рекламы.
 - 🧣 **[Arch-Neofetch](https://web-pentest.github.io/Arch-Neofetch/)** — Моя визитка.
