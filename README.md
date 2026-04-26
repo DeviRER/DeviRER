@@ -28,7 +28,8 @@
   height="10"
   align="left">
 > - 
-## ❄️ О себе
+## ❄️ О себе 
+- [![GitHub Developer Program](https://img.shields.io/badge/GitHub-Developer%20Program-blue)](https://docs.github.com/ru/integrations/concepts/github-developer-program)
 - 🔐 Копаюсь в веб‑уязвимостях, конфигурациях и пайплайнах — интересует всё, что можно сломать и починить.
 - 🐧 Обожаю гибкость и минимализм Арча. Кастомизация — моё всё.
 - ⚙️ Люблю небольшие скрипты и утилиты, которые экономят пару минут, но по ощущениям — целый час.
