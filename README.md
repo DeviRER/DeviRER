@@ -28,7 +28,7 @@
 | ⚙️ | Скрипты как искусство — маленькие утилиты, экономящие минуты, но ощущающиеся как часы |
 | 🎐 | 禅 (Dzen) — тишина в коде, где рождаются чистые эксплойты. Только терминал |
 
-<img align="right" src="https://i.pinimg.com/originals/18/3e/6b/183e6b0f8f08b7a554effc8e9d5718be.gif" width="400" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
+<img align="right" src="https://i.pinimg.com/originals/18/3e/6b/183e6b0f8f08b7a554effc8e9d5718be.gif" width="200" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="60%" height="13" />
