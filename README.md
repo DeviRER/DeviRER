@@ -101,7 +101,7 @@
 ## ©️ Авторские права
 
 <p align="center">
-  <strong>© 2026 web-pentest. All rights reserved.</strong><br>
+  <strong>© 2024-2026 web-pentest. All rights reserved.</strong><br>
   <br>
   <code>🔒 DMCA PROTECTED 🔒</code><br>
   <br>
