@@ -1,68 +1,107 @@
-<!-- ![Coding Vibes](https://33.media.tumblr.com/17ef047ffc04ab733d060c76b8bd9496/tumblr_mxr3q13Ivb1s8jkgco1_500.gif) -->
-
-<!-- ### В цифровом мире нет запертых дверей — есть только код, который нужно понять. -->
+<p align="center">
+ <img src="https://i.pinimg.com/originals/3b/c1/6d/3bc16dac328ddb679d3a05b3ce5276b0.gif" width="150" /> <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=89b4fa&center=true&vCenter=true&width=500&lines=Penetration+Tester;PHP+Developer;Arch+Linux+Enthusiast;DarkVPN+Creator" alt="Typing SVG" />
+<img src="https://i.pinimg.com/originals/3b/c1/6d/3bc16dac328ddb679d3a05b3ce5276b0.gif" width="150" /> </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2500&pause=800&color=00E0FF&center=true&vCenter=true&width=650&lines=In+the+snowy+terminal+night;PHP+%7C+Web+Security+%7C+Linux;One+more+request...+one+more+exploit" alt="Typing intro">
+  <img src="https://img.shields.io/badge/Pentest-Web%20Security-0a1a3a?style=flat-square&logo=kalilinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/OS-Arch%20Linux-1a3a5c?style=flat-square&logo=archlinux&logoColor=white" />
+  <img src="https://img.shields.io/badge/Shell-Zsh-0a1a3a?style=flat-square&logo=zsh&logoColor=white" />
+  <img src="https://img.shields.io/badge/WM-Hyprland-1a3a5c?style=flat-square&logo=linux&logoColor=white" />
 </p>
 
 <p align="center">
-  <img src="https://i.pinimg.com/1200x/48/fd/9a/48fd9a56792b4186f9dcb61015c27ae1.jpg" 
-       alt="Coding Vibes" width="600">
+  <a href="https://docs.github.com/ru/integrations/concepts/github-developer-program">
+    <img src="https://img.shields.io/badge/GitHub-Developer%20Program-0a1a3a?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
 
----
-### 🌐 Мои проекты (Live Sites)
-<!-- *Здесь будут ссылки на мои работающие инструменты:* -->
+<p align="center">
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="150%" height="13" />
+</p>
 
-- 🖼️ **[Privacy Converter](https://web-pentest.github.io/privacy-converter/)** — Оффлайн конвертер изображений (HEIC/JPG/PNG). Без серверов и рекламы.
-- 🧣 **[Arch-Neofetch](https://web-pentest.github.io/Arch-Neofetch/)** — Моя визитка.
-- ☃️ **[TSandCode](https://web-pentest.github.io/TSandCode/)** — зимняя песочница кода
-- ❄️ **[DarkVPN](https://web-pentest.github.io/Web-DarkVPN/)** — Прокси для обхода блокировок.
-- 🚀 *Новые проекты скоро появятся...*
+## <img src="https://i.pinimg.com/originals/97/ad/6a/97ad6acc531f92988fa27d1c5ea234b2.gif" width="30" /> Обо мне
 
-<img 
-  src="https://i.pinimg.com/originals/e3/33/24/e33324f1f3aa3d172aac8e5ac4cdd540.gif"
-  alt="Coding Vibes"
-  width="3000"
-  height="10"
-  align="left">
-> - 
-## ❄️ О себе 
-- [![GitHub Developer Program](https://img.shields.io/badge/GitHub-Developer%20Program-blue)](https://docs.github.com/ru/integrations/concepts/github-developer-program)
-- 🔐 Копаюсь в веб‑уязвимостях, конфигурациях и пайплайнах — интересует всё, что можно сломать и починить.
-- 🐧 Обожаю гибкость и минимализм Арча. Кастомизация — моё всё.
-- ⚙️ Люблю небольшие скрипты и утилиты, которые экономят пару минут, но по ощущениям — целый час.
-- 🧊 Ценю тишину, в которой рождаются самые интересные идеи - Lofi Vibe.
+| 💙 |  |
+|----|--|
+| 🔐 | Погружение в веб‑уязвимости — конфигурации, пайплайны, всё, что можно сломать и починить |
+| 🐧 | Arch Linux + Hyprland — минимализм, кастомизация, абсолютный контроль |
+| ⚙️ | Скрипты как искусство — маленькие утилиты, экономящие минуты, но ощущающиеся как часы |
+| 🎐 | 禅 (Dzen) — тишина в коде, где рождаются чистые эксплойты. Только терминал |
 
-<img 
-  src="https://i.pinimg.com/originals/e3/33/24/e33324f1f3aa3d172aac8e5ac4cdd540.gif"
-  alt="Coding Vibes"
-  width="3000"
-  height="10"
-  align="left">
-> - 
-## 🌨️ Контакты
-[![Telegram](https://img.shields.io/badge/Telegram-2CA5E0?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/archtesting)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord-tracker.com/snowing/)
-[![Instagram](https://img.shields.io/badge/Instagram-111827?style=for-the-badge&logo=instagram&logoColor=00E0FF)](https://instagram.com/_penetrating_)
-[![Steam](https://img.shields.io/badge/Steam-000000?style=for-the-badge&logo=steam&logoColor=white)](https://steamcommunity.com/id/pentesttt/)
+<img align="right" src="https://i.pinimg.com/originals/18/3e/6b/183e6b0f8f08b7a554effc8e9d5718be.gif" width="400" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
 
-<img 
-  src="https://i.pinimg.com/originals/e3/33/24/e33324f1f3aa3d172aac8e5ac4cdd540.gif"
-  alt="Coding Vibes"
-  width="3000"
-  height="10"
-  align="left">
-> - 
-# 💻 Tech Stack
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=FFFFFF) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=FFFFFF) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=FFFFFF) ![ArchLinux](https://img.shields.io/badge/Arch_Linux-1793D1?style=for-the-badge&logo=arch-linux&logoColor=white) ![PHP](https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=FFFFFF) ![Ruby](https://img.shields.io/badge/ruby-%23CC342D.svg?style=for-the-badge&logo=ruby&logoColor=FFFFFF) ![Linux](https://img.shields.io/badge/Linux-020617?style=for-the-badge&logo=linux&logoColor=FFFFFF) 
+<p align="center">
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="60%" height="13" />
+</p>
 
-<img 
-  src="https://i.pinimg.com/originals/e3/33/24/e33324f1f3aa3d172aac8e5ac4cdd540.gif"
-  alt="Coding Vibes"
-  width="3000"
-  height="10"
-  align="left">
-> - 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## <img src="https://i.pinimg.com/originals/97/ad/6a/97ad6acc531f92988fa27d1c5ea234b2.gif" width="30" /> Технологии
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=php,js,html,css,ruby,bash,linux,arch,git,vim&theme=dark" />
+</p>
+
+<p align="center">
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="60%" height="13" />
+</p>
+
+## <img src="https://i.pinimg.com/originals/97/ad/6a/97ad6acc531f92988fa27d1c5ea234b2.gif" width="30" /> Мои проекты
+
+<br>
+
+<div align="center">
+
+|  |  |
+|--|--|
+| <a href="https://web-pentest.github.io/Web-DarkVPN/"><img src="https://img.shields.io/badge/🌑 DarkVPN-1a1a2e?style=for-the-badge&logo=github&logoColor=white"></a> | 400+ прокси для обхода блокировок |
+| <a href="https://web-pentest.github.io/TSandCode/"><img src="https://img.shields.io/badge/⚡ TSandCode-16213e?style=for-the-badge&logo=javascript&logoColor=white"></a> | Онлайн-редактор HTML/CSS/JS |
+| <a href="https://web-pentest.github.io/Arch-Neofetch/"><img src="https://img.shields.io/badge/🐧 Arch‑Neofetch-0f3460?style=for-the-badge&logo=archlinux&logoColor=white"></a> | Моя визитка в стиле Arch |
+| <a href="https://web-pentest.github.io/privacy-converter/"><img src="https://img.shields.io/badge/🖼️ Privacy Converter-533483?style=for-the-badge&logo=image&logoColor=white"></a> | Оффлайн конвертер изображений |
+| 🚀 Новые проекты скоро появятся... |  |
+
+</div>
+
+<p align="center">
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="150%" height="13" />
+</p>
+
+## <img src="https://i.pinimg.com/originals/97/ad/6a/97ad6acc531f92988fa27d1c5ea234b2.gif" width="30" /> Контакты
+
+<br>
+
+<p align="center">
+  <a href="https://github.com/web-pentest">
+    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://t.me/archtesting">
+    <img src="https://img.shields.io/badge/Telegram-1a3a5c?style=for-the-badge&logo=telegram&logoColor=white" />
+  </a>
+  <a href="https://discord-tracker.com/snowing/">
+    <img src="https://img.shields.io/badge/Discord-1b2b5e?style=for-the-badge&logo=discord&logoColor=white" />
+  </a>
+  <a href="https://instagram.com/_penetrating_">
+    <img src="https://img.shields.io/badge/Instagram-0a1a3a?style=for-the-badge&logo=instagram&logoColor=00E0FF" />
+  </a>
+  <a href="https://steamcommunity.com/id/pentesttt/">
+    <img src="https://img.shields.io/badge/Steam-0f172a?style=for-the-badge&logo=steam&logoColor=white" />
+  </a>
+  <a href="https://t.me/TPickME">
+    <img src="https://img.shields.io/badge/TPickME-0a2a4a?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="150%" height="13" />
+</p>
+
+## ©️ Авторские права
+
+<p align="center">
+  <strong>© 2026 web-pentest. All rights reserved.</strong><br>
+  <br>
+  <code>🔒 DMCA PROTECTED 🔒</code><br>
+  <br>
+  <sub>Любое копирование, распространение или использование материалов<br>
+  без письменного разрешения автора ЗАПРЕЩЕНО и будет преследоваться<br>
+  по закону об авторских правах (DMCA, статья 1301-1312 ГК РФ).</sub><br>
+  <br>
+</p>
