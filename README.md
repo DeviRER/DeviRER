@@ -109,4 +109,7 @@
   без письменного разрешения автора ЗАПРЕЩЕНО и будет преследоваться<br>
   по закону об авторских правах (DMCA, статья 1301-1312 ГК РФ).</sub><br>
   <br>
+  <a href="https://github.com/web-pentest/web-pentest/blob/main/DMCA.md">
+    <img src="https://img.shields.io/badge/Подам_DMCA-жалобу-cc0000?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
 </p>
