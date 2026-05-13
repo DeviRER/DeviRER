@@ -31,7 +31,7 @@
 <img align="right" src="https://i.pinimg.com/originals/18/3e/6b/183e6b0f8f08b7a554effc8e9d5718be.gif" width="200" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="60%" height="13" />
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="80%" height="13" />
 </p>
 
 ## <img src="https://i.pinimg.com/originals/97/ad/6a/97ad6acc531f92988fa27d1c5ea234b2.gif" width="30" /> Технологии
@@ -41,7 +41,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="60%" height="13" />
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="80%" height="13" />
 </p>
 
 ## <img src="https://i.pinimg.com/originals/97/ad/6a/97ad6acc531f92988fa27d1c5ea234b2.gif" width="30" /> Мои проекты
