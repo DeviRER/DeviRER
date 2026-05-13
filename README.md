@@ -30,8 +30,8 @@
 
 <img align="right" src="https://i.pinimg.com/originals/18/3e/6b/183e6b0f8f08b7a554effc8e9d5718be.gif" width="200" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="60%" height="13" />
+<p align="left">
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="75%" height="13" />
 </p>
 
 ## <img src="https://i.pinimg.com/originals/97/ad/6a/97ad6acc531f92988fa27d1c5ea234b2.gif" width="30" /> Технологии
@@ -40,13 +40,16 @@
   <img src="https://skillicons.dev/icons?i=php,js,html,css,ruby,bash,linux,arch,git,vim&theme=dark" />
 </p>
 
-<p align="center">
-  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="60%" height="13" />
+<p align="left">
+  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="75%" height="13" />
 </p>
 
 ## <img src="https://i.pinimg.com/originals/97/ad/6a/97ad6acc531f92988fa27d1c5ea234b2.gif" width="30" /> Мои проекты
 
 <br>
+
+<img align="left" src="https://i.pinimg.com/originals/87/c9/8c/87c98c6fe8453384cb85b35ea71b3830.gif" width="130" />
+<img align="right" src="https://i.pinimg.com/originals/87/c9/8c/87c98c6fe8453384cb85b35ea71b3830.gif" width="130" />
 
 <div align="center">
 
@@ -59,6 +62,8 @@
 | 🚀 Новые проекты скоро появятся... |  |
 
 </div>
+
+<br clear="both" />
 
 <p align="center">
   <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="150%" height="13" />
