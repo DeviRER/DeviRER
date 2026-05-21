@@ -93,9 +93,10 @@
     <img src="https://img.shields.io/badge/TPickME-0a2a4a?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
-
 <p align="center">
-  <img src="https://i.pinimg.com/originals/ff/a9/6e/ffa96ede4039820cdac1185df70b8dc7.gif" width="150%" height="13" />
+  <a href="https://profile.hackthebox.com/profile/019e4a3d-a2b7-7196-8496-53e9306da41c">
+    <img src="https://img.shields.io/badge/Hack_The_Box-111927?style=for-the-badge&logo=hackthebox&logoColor=9FEF00" />
+  </a>
 </p>
 
 ## ©️ Авторские права
