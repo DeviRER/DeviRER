@@ -74,7 +74,7 @@
   <a href="https://github.com/web-pentest">
     <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=cc3333" />
   </a>
-  <a href="https://t.me/archtesting">
+  <a href="https://t.me/webpentestgithub">
     <img src="https://img.shields.io/badge/Telegram-0a0a0a?style=for-the-badge&logo=telegram&logoColor=cc3333" />
   </a>
   <a href="https://discord-tracker.com/snowing/">
