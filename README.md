@@ -89,6 +89,9 @@
   <a href="https://t.me/TPickME">
     <img src="https://img.shields.io/badge/TPickME-0a0a0a?style=for-the-badge&logo=github&logoColor=cc3333" />
   </a>
+ <a href="https://app.hackthebox.com/users/1552841">
+  <img src="https://img.shields.io/badge/HackTheBox-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=cc3333" />
+</a>
 </p>
 
 <p align="center">
