@@ -16,6 +16,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://app.hackthebox.com/users/1552841">
+    <img src="https://img.shields.io/badge/СТРАНИЦА_ВРЕМЕННО_ЗАКРЫТА,_УШЕЛ_НА_HTB!-CC0000?style=for-the-badge&logo=hackthebox&logoColor=white&logoSize=auto" width="666" />
+  </a>
+</p>
+
 ## <img src="https://i.pinimg.com/originals/b1/f3/c6/b1f3c658752d133f49c1432e3134247c.gif" width="33" /> Обо мне
 
 | 🩸 |  |
