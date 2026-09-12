@@ -22,7 +22,7 @@
   </a>
 </p>
 
-## <img src="https://i.pinimg.com/originals/b1/f3/c6/b1f3c658752d133f49c1432e3134247c.gif" width="33" /> Обо мне
+## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Обо мне
 
 | 🩸 |  |
 |-----|--|
@@ -38,7 +38,7 @@
   <img src="https://i.pinimg.com/originals/19/8a/96/198a963eabac9c8a090124a1538b23c4.gif" width="75%" height="13" />
 </p>
 
-## <img src="https://i.pinimg.com/originals/b1/f3/c6/b1f3c658752d133f49c1432e3134247c.gif" width="33" /> Технологии
+## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Технологии
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,js,html,css,ruby,bash,linux,arch,git,vim&theme=dark" />
@@ -48,7 +48,7 @@
   <img src="https://i.pinimg.com/originals/19/8a/96/198a963eabac9c8a090124a1538b23c4.gif" width="75%" height="13" />
 </p>
 
-## <img src="https://i.pinimg.com/originals/b1/f3/c6/b1f3c658752d133f49c1432e3134247c.gif" width="33" /> Мои проекты
+## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Мои проекты
 
 <br>
 
@@ -73,7 +73,7 @@
   <img src="https://i.pinimg.com/originals/19/8a/96/198a963eabac9c8a090124a1538b23c4.gif" width="150%" height="13" />
 </p>
 
-## <img src="https://i.pinimg.com/originals/b1/f3/c6/b1f3c658752d133f49c1432e3134247c.gif" width="33" /> Контакты
+## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Контакты
 
 <br>
 
