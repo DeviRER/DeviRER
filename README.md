@@ -32,7 +32,7 @@
 | ⚰️ | Скрипты как искусство — маленькие утилиты, экономящие минуты, но ощущающиеся как часы |
 | ⛩️ | 禅 (Dzen) — тишина в коде, где рождаются чистые эксплойты. Только терминал |
 
-<img align="right" src="https://i.pinimg.com/originals/f7/92/c4/f792c4bdf5634c6ab0ddd76efa6e2dfb.gif" width="200" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
+<img align="right" src="https://github.com/web-pentest/Scriptable/blob/main/img/git1.gif" width="200" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
 
 <p align="left">
   <img src="https://i.pinimg.com/originals/19/8a/96/198a963eabac9c8a090124a1538b23c4.gif" width="75%" height="13" />
@@ -52,8 +52,8 @@
 
 <br>
 
-<img align="left" src="https://i.pinimg.com/originals/90/9a/95/909a95ec6c623d31abd2601225a8cfaf.gif" width="130" />
-<img align="right" src="https://i.pinimg.com/originals/90/9a/95/909a95ec6c623d31abd2601225a8cfaf.gif" width="130" />
+<img align="left" src="https://github.com/web-pentest/Scriptable/blob/main/img/git7.gif" width="130" />
+<img align="right" src="https://github.com/web-pentest/Scriptable/blob/main/img/git7.gif" width="130" />
 
 <div align="center">
 
