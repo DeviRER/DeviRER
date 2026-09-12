@@ -22,7 +22,7 @@
   </a>
 </p>
 
-## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Обо мне
+## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git5.gif" width="50" /> Обо мне
 
 | 🌿 |  |
 |-----|--|
@@ -38,7 +38,7 @@
   <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitbanner222.gif" width="75%" height="13" />
 </p>
 
-## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Технологии
+## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git5.gif" width="50" /> Технологии
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=php,js,html,css,ruby,bash,linux,arch,git,vim&theme=dark" />
@@ -48,7 +48,7 @@
   <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitbanner222.gif" width="75%" height="13" />
 </p>
 
-## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Мои проекты
+## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git5.gif" width="50" /> Мои проекты
 
 <br>
 
@@ -76,7 +76,7 @@
   <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitbanner222.gif" width="150%" height="13" />
 </p>
 
-## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Контакты
+## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git5.gif" width="50" /> Контакты
 
 <br>
 
