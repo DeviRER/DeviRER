@@ -1,30 +1,30 @@
 <p align="center">
  <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitsel333.gif" width="155" /> 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=8a2a2a&center=true&vCenter=true&width=500&lines=Penetration+Tester;PHP+Developer;Arch+Linux+Enthusiast;DarkVPN+Creator" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF41&center=true&vCenter=true&width=500&lines=Penetration+Tester;PHP+Developer;Arch+Linux+Enthusiast;DarkVPN+Creator" alt="Typing SVG" />
 <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitsel333.gif" width="155" /> </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Pentest-Web%20Security-1a1a1a?style=flat-square&logo=kalilinux&logoColor=8a2a2a" />
-  <img src="https://img.shields.io/badge/OS-Arch%20Linux-1a1a1a?style=flat-square&logo=archlinux&logoColor=8a2a2a" />
-  <img src="https://img.shields.io/badge/Shell-Zsh-1a1a1a?style=flat-square&logo=zsh&logoColor=8a2a2a" />
-  <img src="https://img.shields.io/badge/WM-Hyprland-1a1a1a?style=flat-square&logo=linux&logoColor=8a2a2a" />
+  <img src="https://img.shields.io/badge/Pentest-Web%20Security-1a1a1a?style=flat-square&logo=kalilinux&logoColor=00FF41" />
+  <img src="https://img.shields.io/badge/OS-Arch%20Linux-1a1a1a?style=flat-square&logo=archlinux&logoColor=00FF41" />
+  <img src="https://img.shields.io/badge/Shell-Zsh-1a1a1a?style=flat-square&logo=zsh&logoColor=00FF41" />
+  <img src="https://img.shields.io/badge/WM-Hyprland-1a1a1a?style=flat-square&logo=linux&logoColor=00FF41" />
 </p>
 
 <p align="center">
   <a href="https://docs.github.com/ru/integrations/concepts/github-developer-program">
-    <img src="https://img.shields.io/badge/GitHub-Developer%20Program-1a1a1a?style=for-the-badge&logo=github&logoColor=8a2a2a" />
+    <img src="https://img.shields.io/badge/GitHub-Developer%20Program-1a1a1a?style=for-the-badge&logo=github&logoColor=00FF41" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://app.hackthebox.com/users/1552841">
-    <img src="https://img.shields.io/badge/СТРАНИЦА_ВРЕМЕННО_ЗАКРЫТА,_УШЕЛ_НА_HTB!-CC0000?style=for-the-badge&logo=hackthebox&logoColor=white&logoSize=auto" width="666" />
+    <img src="https://img.shields.io/badge/СТРАНИЦА_ВРЕМЕННО_ЗАКРЫТА,_УШЕЛ_НА_HTB!-1a1a1a?style=for-the-badge&logo=hackthebox&logoColor=00FF41&logoSize=auto" width="666" />
   </a>
 </p>
 
 ## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Обо мне
 
-| 🩸 |  |
+| 🌿 |  |
 |-----|--|
 | 👑 | **Основатель и босс** организации [TPickME](https://github.com/TPickME) |
 | 💀 | Погружение в веб‑уязвимости — конфигурации, пайплайны, всё, что можно сломать и починить |
@@ -59,10 +59,13 @@
 
 |  |  |
 |--|--|
-| <a href="https://web-pentest.github.io/Web-DarkVPN/"><img src="https://img.shields.io/badge/🌑%20DarkVPN-0a0a0a?style=for-the-badge&logo=github&logoColor=8a2a2a"></a> | 400+ прокси для обхода блокировок |
-| <a href="https://web-pentest.github.io/TSandCode/"><img src="https://img.shields.io/badge/⚡%20TSandCode-0a0a0a?style=for-the-badge&logo=javascript&logoColor=8a2a2a"></a> | Онлайн-редактор HTML/CSS/JS |
-| <a href="https://web-pentest.github.io/Arch-Neofetch/"><img src="https://img.shields.io/badge/🐧%20Arch‑Neofetch-0a0a0a?style=for-the-badge&logo=archlinux&logoColor=8a2a2a"></a> | Моя визитка в стиле Arch |
-| <a href="https://web-pentest.github.io/privacy-converter/"><img src="https://img.shields.io/badge/🖼️%20Privacy%20Converter-0a0a0a?style=for-the-badge&logo=image&logoColor=8a2a2a"></a> | Оффлайн конвертер изображений |
+| <a href="https://web-pentest.github.io/Web-DarkVPN/"><img src="https://img.shields.io/badge/🌑%20DarkVPN-0a0a0a?style=for-the-badge&logo=github&logoColor=00FF41"></a> | 400+ прокси для обхода блокировок |
+| <a href="https://web-pentest.github.io/TSandCode/"><img src="https://img.shields.io/badge/⚡%20TSandCode-0a0a0a?style=for-the-badge&logo=javascript&logoColor=00FF41"></a> | Онлайн-редактор HTML/CSS/JS |
+| <a href="https://web-pentest.github.io/Arch-Neofetch/"><img src="https://img.shields.io/badge/🐧%20Arch‑Neofetch-0a0a0a?style=for-the-badge&logo=archlinux&logoColor=00FF41"></a> | Моя визитка в стиле Arch |
+| <a href="https://web-pentest.github.io/privacy-converter/"><img src="https://img.shields.io/badge/🖼️%20Privacy%20Converter-0a0a0a?style=for-the-badge&logo=image&logoColor=00FF41"></a> | Оффлайн конвертер изображений |
+| <a href="https://github.com/TPickME/IceScan"><img src="https://img.shields.io/badge/❄️%20IceScan-0a0a0a?style=for-the-badge&logo=github&logoColor=00FF41"></a> | Сканер уязвимостей |
+| <a href="https://github.com/TPickME/NightmarePhish"><img src="https://img.shields.io/badge/🌑%20NightmarePhish-0a0a0a?style=for-the-badge&logo=github&logoColor=00FF41"></a> | Фишинговый инструмент |
+| <a href="https://github.com/TPickME/VeilProxy"><img src="https://img.shields.io/badge/👁️%20VeilProxy-0a0a0a?style=for-the-badge&logo=github&logoColor=00FF41"></a> | Анонимный прокси |
 | 🚀 Новые проекты скоро появятся... |  |
 
 </div>
@@ -79,25 +82,25 @@
 
 <p align="center">
   <a href="https://github.com/web-pentest">
-    <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=cc3333" />
+    <img src="https://img.shields.io/badge/GitHub-0a0a0a?style=for-the-badge&logo=github&logoColor=00FF41" />
   </a>
   <a href="https://t.me/webpentestgithub">
-    <img src="https://img.shields.io/badge/Telegram-0a0a0a?style=for-the-badge&logo=telegram&logoColor=cc3333" />
+    <img src="https://img.shields.io/badge/Telegram-0a0a0a?style=for-the-badge&logo=telegram&logoColor=00FF41" />
   </a>
   <a href="https://discord-tracker.com/snowing/">
-    <img src="https://img.shields.io/badge/Discord-0a0a0a?style=for-the-badge&logo=discord&logoColor=cc3333" />
+    <img src="https://img.shields.io/badge/Discord-0a0a0a?style=for-the-badge&logo=discord&logoColor=00FF41" />
   </a>
   <a href="https://instagram.com/_penetrating_">
-    <img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=cc3333" />
+    <img src="https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=00FF41" />
   </a>
   <a href="https://steamcommunity.com/id/pentesttt/">
-    <img src="https://img.shields.io/badge/Steam-0a0a0a?style=for-the-badge&logo=steam&logoColor=cc3333" />
+    <img src="https://img.shields.io/badge/Steam-0a0a0a?style=for-the-badge&logo=steam&logoColor=00FF41" />
   </a>
   <a href="https://t.me/TPickME">
-    <img src="https://img.shields.io/badge/TPickME-0a0a0a?style=for-the-badge&logo=github&logoColor=cc3333" />
+    <img src="https://img.shields.io/badge/TPickME-0a0a0a?style=for-the-badge&logo=github&logoColor=00FF41" />
   </a>
  <a href="https://app.hackthebox.com/users/1552841">
-  <img src="https://img.shields.io/badge/HackTheBox-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=cc3333" />
+  <img src="https://img.shields.io/badge/HackTheBox-0a0a0a?style=for-the-badge&logo=hackthebox&logoColor=00FF41" />
 </a>
 </p>
 
