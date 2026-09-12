@@ -35,7 +35,7 @@
 <img align="right" src="https://github.com/web-pentest/Scriptable/blob/main/img/git1.gif" width="200" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
 
 <p align="left">
-  <img src="https://i.pinimg.com/originals/19/8a/96/198a963eabac9c8a090124a1538b23c4.gif" width="75%" height="13" />
+  <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitbanner222.gif" width="75%" height="13" />
 </p>
 
 ## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Технологии
@@ -45,7 +45,7 @@
 </p>
 
 <p align="left">
-  <img src="https://i.pinimg.com/originals/19/8a/96/198a963eabac9c8a090124a1538b23c4.gif" width="75%" height="13" />
+  <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitbanner222.gif" width="75%" height="13" />
 </p>
 
 ## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Мои проекты
@@ -70,7 +70,7 @@
 <br clear="both" />
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/19/8a/96/198a963eabac9c8a090124a1538b23c4.gif" width="150%" height="13" />
+  <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitbanner222.gif" width="150%" height="13" />
 </p>
 
 ## <img src="https://github.com/web-pentest/Scriptable/blob/main/img/git3.gif" width="88" /> Контакты
@@ -102,7 +102,7 @@
 </p>
 
 <p align="center">
-  <img src="https://i.pinimg.com/originals/19/8a/96/198a963eabac9c8a090124a1538b23c4.gif" width="150%" height="13" />
+  <img src="https://github.com/web-pentest/Scriptable/blob/main/img/gitbanner222.gif" width="150%" height="13" />
 </p>
 
 ## ©️ Авторские права
