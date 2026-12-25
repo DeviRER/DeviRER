@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="124" viewBox="0 0 680 124" role="img" aria-labelledby="title desc">
+<title id="title">TPickME · Founder &amp; Lead</title>
+<desc id="desc">Blackened silver founder’s seal with a Gothic rose window and a drifting silver highlight.</desc>
+<defs>
+ <linearGradient id="stone" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#292929"/><stop offset=".38" stop-color="#131313"/><stop offset=".7" stop-color="#101010"/><stop offset="1" stop-color="#242424"/></linearGradient>
+ <linearGradient id="steel" x2="0%" y2="100%" gradientUnits="objectBoundingBox"><stop stop-color="#d8d8d8"/><stop offset=".3" stop-color="#727272"/><stop offset=".62" stop-color="#a7a7a7"/><stop offset="1" stop-color="#4f4f4f"/></linearGradient>
+ <linearGradient id="light"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grain" width="13" height="11" patternUnits="userSpaceOnUse"><path d="M1 3h2m5 5h1M11 1h1M4 10h1" stroke="#fff" opacity=".14" stroke-width=".6"/><path d="M2 7h3m8-3H9" stroke="#000" opacity=".8" stroke-width=".7"/></pattern>
+ <clipPath id="face"><path d="M50 62 77 35 102 35 117 20 563 20 578 35 603 35 630 62 603 89 578 89 563 104 117 104 102 89 77 89Z"/></clipPath>
+</defs>
+<path d="M8 62h38m588 0h38M24 55l7 7-7 7-7-7zM656 55l7 7-7 7-7-7z" fill="#141414" stroke="#838383"/>
+<path d="M50 62 77 35 102 35 117 20 563 20 578 35 603 35 630 62 603 89 578 89 563 104 117 104 102 89 77 89Z" fill="url(#stone)" stroke="url(#steel)" stroke-width="2"/>
+<path d="M50 62 77 35 102 35 117 20 563 20 578 35 603 35 630 62 603 89 578 89 563 104 117 104 102 89 77 89Z" fill="url(#grain)" opacity=".55"/>
+<path d="M58 62 80 40h24l15-15h442l15 15h24l22 22-22 22h-24l-15 15H119l-15-15H80Z" fill="none" stroke="#555"/>
+<path d="M81 61h27m464 0h27M201 36h103m72 0h103M201 88h103m72 0h103" stroke="#626262" fill="none"/>
+<g fill="none" stroke="url(#steel)" stroke-width="1.25">
+ <circle cx="145" cy="62" r="26"/><circle cx="145" cy="62" r="22.5"/><ellipse cx="145" cy="48" rx="4.3" ry="9.5" transform="rotate(0 145 62)"/><ellipse cx="145" cy="48" rx="4.3" ry="9.5" transform="rotate(45 145 62)"/><ellipse cx="145" cy="48" rx="4.3" ry="9.5" transform="rotate(90 145 62)"/><ellipse cx="145" cy="48" rx="4.3" ry="9.5" transform="rotate(135 145 62)"/><ellipse cx="145" cy="48" rx="4.3" ry="9.5" transform="rotate(180 145 62)"/><ellipse cx="145" cy="48" rx="4.3" ry="9.5" transform="rotate(225 145 62)"/><ellipse cx="145" cy="48" rx="4.3" ry="9.5" transform="rotate(270 145 62)"/><ellipse cx="145" cy="48" rx="4.3" ry="9.5" transform="rotate(315 145 62)"/><circle cx="145" cy="62" r="4"/>
+ <path d="M535 37c-6 10-25 16-25 32a25 25 0 0 0 50 0c0-16-19-22-25-32zm0 9c-5 8-18 12-18 24a18 18 0 0 0 36 0c0-12-13-16-18-24zm0 7v29m-9-17h18"/>
+</g>
+<g fill="#e8e8e8" text-anchor="middle">
+ <text x="340" y="58" font-family="Georgia,DejaVu Serif,serif" font-size="27" font-weight="700" letter-spacing="3.3">TPickME</text>
+ <text x="340" y="77" font-family="Georgia,DejaVu Serif,serif" font-size="10.5" letter-spacing="3" fill="#bcbcbc">FOUNDER &amp; LEAD</text>
+</g>
+<path d="M340 29l4 4-4 4-4-4zm0 56 4 4-4 4-4-4z" fill="#d0d0d0"/>
+<g clip-path="url(#face)"><g transform="skewX(-19)"><rect x="-200" y="0" width="134" height="124" fill="url(#light)" opacity=".23">
+<animate attributeName="x" values="-200;-200;720;720" keyTimes="0;.19;.64;1" dur="6s" repeatCount="indefinite"/>
+</rect></g></g>
+</svg>
