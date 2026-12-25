@@ -42,8 +42,8 @@
 
 <br>
 
-<img align="left" src="https://i.pinimg.com/originals/6e/c2/8f/6ec28feb5e9606e8877e046f59ec8673.gif" width="120" />
-<img align="right" src="https://i.pinimg.com/originals/6e/c2/8f/6ec28feb5e9606e8877e046f59ec8673.gif" width="120" />
+<img align="left" src="https://i.pinimg.com/originals/7e/3b/d6/7e3bd6706ae17b0a6ed356dd7f2ccb59.gif" width="120" />
+<img align="right" src="https://i.pinimg.com/originals/7e/3b/d6/7e3bd6706ae17b0a6ed356dd7f2ccb59.gif" width="120" />
 
 <div align="center">
 
