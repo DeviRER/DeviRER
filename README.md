@@ -25,7 +25,7 @@
 </p>
 
 <p align="left">
-  <img src="https://i.pinimg.com/originals/21/2b/55/212b558cd367dcd95b383d0e0db92ae4.gif" width="75%" height="13" />
+  <img src="https://i.pinimg.com/originals/21/2b/55/212b558cd367dcd95b383d0e0db92ae4.gif" width="150%" height="13" />
 </p>
 
 ## <img src="https://i.pinimg.com/originals/3c/3c/f3/3c3cf39e307538e4e8231409994aabf7.gif" width="30" /> Technologies
