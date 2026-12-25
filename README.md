@@ -16,6 +16,12 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/TPickME">
+    <img src="./assets/tpickme-founder.svg" width="500" alt="TPickME · Founder &amp; Lead" />
+  </a>
+</p>
+
 ## <img src="https://i.pinimg.com/originals/3c/3c/f3/3c3cf39e307538e4e8231409994aabf7.gif" width="30" /> Card
 
 <p align="center">
