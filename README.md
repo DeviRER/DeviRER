@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/TPickME">
-    <img src="./assets/tpickme-founder.svg" width="500" alt="TPickME · Founder &amp; Lead" />
+    <img src="./assets/tpickme-founder.svg" width="300" alt="TPickME · Founder &amp; Lead" />
   </a>
 </p>
 
