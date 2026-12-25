@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://github.com/TPickME">
-    <img src="./assets/about-me-angel.svg" width="700" alt="About Me: founder of TPickME; web security, Arch Linux, Hyprland, scripting, and the terminal." />
+    <img src="./assets/about-me-angel.svg" width="750" alt="About Me: founder of TPickME; web security, Arch Linux, Hyprland, scripting, and the terminal." />
   </a>
 </p>
 
