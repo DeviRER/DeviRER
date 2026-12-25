@@ -24,8 +24,6 @@
   </a>
 </p>
 
-<img align="right" src="https://i.pinimg.com/originals/df/53/e8/df53e83a96f657c3611aebc5ccf85b55.gif" width="200" style="margin-left: 20px; margin-bottom: 10px;" alt="image">
-
 <p align="left">
   <img src="https://i.pinimg.com/originals/21/2b/55/212b558cd367dcd95b383d0e0db92ae4.gif" width="75%" height="13" />
 </p>
