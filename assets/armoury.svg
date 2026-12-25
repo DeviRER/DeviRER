@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="140" viewBox="0 0 900 140" role="img" aria-labelledby="title description">
+<title id="title">Armoury</title><desc id="description">Pentest: Web Security. OS: Arch Linux. Shell: Bash. Window manager: Hyprland.</desc>
+<defs>
+ <path id="arch" d="M8 116V58Q8 32 102 7Q196 32 196 58V116Z"/>
+ <linearGradient id="stone" x1="0%" y1="0%" x2="0%" y2="100%"><stop stop-color="#272727"/><stop offset=".56" stop-color="#111"/><stop offset="1" stop-color="#1b1b1b"/></linearGradient>
+ <linearGradient id="edge" x1="0%" y1="0%" x2="100%" y2="100%"><stop stop-color="#8e8e8e"/><stop offset=".25" stop-color="#ddd"/><stop offset=".73" stop-color="#383838"/><stop offset="1" stop-color="#9d9d9d"/></linearGradient>
+ <linearGradient id="beam"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".92"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+ <pattern id="grain" width="14" height="11" patternUnits="userSpaceOnUse"><path d="M1 2h4M8 7h3M3 9h1" fill="none" stroke="#fff" stroke-opacity=".065" stroke-width=".6"/></pattern>
+ <clipPath id="arch-edges"><use href="#arch" x="24" y="3" stroke="#fff"/><use href="#arch" x="240" y="3" stroke="#fff"/><use href="#arch" x="456" y="3" stroke="#fff"/><use href="#arch" x="672" y="3" stroke="#fff"/></clipPath>
+ <mask id="rims" maskUnits="userSpaceOnUse" x="0" y="0" width="900" height="140"><use href="#arch" x="24" y="3" fill="none" stroke="#fff" stroke-width="2.8"/><use href="#arch" x="240" y="3" fill="none" stroke="#fff" stroke-width="2.8"/><use href="#arch" x="456" y="3" fill="none" stroke="#fff" stroke-width="2.8"/><use href="#arch" x="672" y="3" fill="none" stroke="#fff" stroke-width="2.8"/></mask>
+ <style>@media(prefers-reduced-motion:reduce){.sheen{display:none}}</style>
+</defs>
+<path d="M10 128H890M31 133H869" fill="none" stroke="#4d4d4d" stroke-width="1"/>
+<g transform="translate(24 3)">
+ <use href="#arch" fill="url(#stone)" stroke="url(#edge)" stroke-width="1.25"/>
+ <use href="#arch" fill="url(#grain)"/>
+ <path d="M15 110V60Q15 36 102 15Q189 36 189 60V110" fill="none" stroke="#787878" stroke-width=".7" opacity=".8"/>
+ <g transform="translate(102 44)" fill="none" stroke="#d4d4d4" stroke-width="1.15"><path d="M0 -7L6 -3V2Q3 6 0 8Q-3 6-6 2V-3Z M0-4V4M-3 0H3"/></g>
+ <path d="M45 60H81M123 60H159" fill="none" stroke="#696969" stroke-width=".65"/>
+ <text x="102" y="76" font-family="monospace" font-size="10" letter-spacing="3.1" text-anchor="middle" fill="#bcbcbc">PENTEST</text>
+ <text x="102" y="99" font-family="Georgia,serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#f3f3f3">Web Security</text>
+ <circle cx="23" cy="104" r="1.6" fill="#9d9d9d"/><circle cx="181" cy="104" r="1.6" fill="#9d9d9d"/>
+</g>
+<g transform="translate(240 3)">
+ <use href="#arch" fill="url(#stone)" stroke="url(#edge)" stroke-width="1.25"/>
+ <use href="#arch" fill="url(#grain)"/>
+ <path d="M15 110V60Q15 36 102 15Q189 36 189 60V110" fill="none" stroke="#787878" stroke-width=".7" opacity=".8"/>
+ <g transform="translate(102 44)" fill="none" stroke="#d4d4d4" stroke-width="1.15"><path d="M-8 7L0-8L8 7L0 3Z M-3 3L0-2L3 3"/></g>
+ <path d="M45 60H81M123 60H159" fill="none" stroke="#696969" stroke-width=".65"/>
+ <text x="102" y="76" font-family="monospace" font-size="10" letter-spacing="3.1" text-anchor="middle" fill="#bcbcbc">OS</text>
+ <text x="102" y="99" font-family="Georgia,serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#f3f3f3">Arch Linux</text>
+ <circle cx="23" cy="104" r="1.6" fill="#9d9d9d"/><circle cx="181" cy="104" r="1.6" fill="#9d9d9d"/>
+</g>
+<g transform="translate(456 3)">
+ <use href="#arch" fill="url(#stone)" stroke="url(#edge)" stroke-width="1.25"/>
+ <use href="#arch" fill="url(#grain)"/>
+ <path d="M15 110V60Q15 36 102 15Q189 36 189 60V110" fill="none" stroke="#787878" stroke-width=".7" opacity=".8"/>
+ <g transform="translate(102 44)" fill="none" stroke="#d4d4d4" stroke-width="1.15"><path d="M-7-5l5 5-5 5M1 5h7"/></g>
+ <path d="M45 60H81M123 60H159" fill="none" stroke="#696969" stroke-width=".65"/>
+ <text x="102" y="76" font-family="monospace" font-size="10" letter-spacing="3.1" text-anchor="middle" fill="#bcbcbc">SHELL</text>
+ <text x="102" y="99" font-family="Georgia,serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#f3f3f3">Bash</text>
+ <circle cx="23" cy="104" r="1.6" fill="#9d9d9d"/><circle cx="181" cy="104" r="1.6" fill="#9d9d9d"/>
+</g>
+<g transform="translate(672 3)">
+ <use href="#arch" fill="url(#stone)" stroke="url(#edge)" stroke-width="1.25"/>
+ <use href="#arch" fill="url(#grain)"/>
+ <path d="M15 110V60Q15 36 102 15Q189 36 189 60V110" fill="none" stroke="#787878" stroke-width=".7" opacity=".8"/>
+ <g transform="translate(102 44)" fill="none" stroke="#d4d4d4" stroke-width="1.15"><path d="M-7-7H7V7H-7Z M-7 0H7M0-7V7"/></g>
+ <path d="M45 60H81M123 60H159" fill="none" stroke="#696969" stroke-width=".65"/>
+ <text x="102" y="76" font-family="monospace" font-size="10" letter-spacing="3.1" text-anchor="middle" fill="#bcbcbc">WM</text>
+ <text x="102" y="99" font-family="Georgia,serif" font-size="20" font-weight="bold" text-anchor="middle" fill="#f3f3f3">Hyprland</text>
+ <circle cx="23" cy="104" r="1.6" fill="#9d9d9d"/><circle cx="181" cy="104" r="1.6" fill="#9d9d9d"/>
+</g>
+<g class="sheen" mask="url(#rims)"><rect x="-175" y="0" width="175" height="140" fill="url(#beam)" transform="skewX(-11)"><animate attributeName="x" values="-175;1100" dur="6s" repeatCount="indefinite"/></rect></g>
+</svg>
